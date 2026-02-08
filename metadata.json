@@ -1,0 +1,8 @@
+{
+  "name": "InterviewCoach.ai",
+  "description": "AI-powered interview preparation coach offering real-time speech and body language feedback using Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
